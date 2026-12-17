@@ -95,14 +95,14 @@ button { font: inherit; }
 .btn-lg { padding: 15px 24px; font-size: 17px; }
 
 /* ── 히어로 ───────────────────────────────────── */
-.hero { position: relative; color: #fff; overflow: hidden; background: var(--ink); }
-.hero-media { position: absolute; inset: 0; }
-.hero-media img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 62%; }
+.hero { position: relative; color: #fff; overflow: hidden; background: #0a0c10; }
+.hero-media { position: relative; width: 100%; aspect-ratio: 3 / 2; overflow: hidden; }
+.hero-media img { display: block; width: 100%; height: 100%; object-fit: cover; object-position: 76% 46%; }
 .hero-media::after {
   content: ""; position: absolute; inset: 0;
-  background: linear-gradient(180deg, rgba(10, 13, 17, .72) 0%, rgba(10, 13, 17, .58) 45%, rgba(10, 13, 17, .82) 100%);
+  background: linear-gradient(180deg, rgba(10, 12, 16, .18) 0%, rgba(10, 12, 16, .34) 45%, rgba(10, 12, 16, .82) 86%, #0a0c10 100%);
 }
-.hero-in { position: relative; padding: 56px 0 44px; }
+.hero-in { position: relative; padding: 18px 0 40px; }
 .hero-kicker {
   display: inline-flex; align-items: center; gap: 8px;
   font-size: 13px; font-weight: 700; letter-spacing: .02em;
@@ -367,7 +367,8 @@ button { font: inherit; }
 
 /* ── 넓은 화면 ────────────────────────────────── */
 @media (min-width: 640px) {
-  .hero-in { padding: 76px 0 60px; }
+  .hero-media { aspect-ratio: 21 / 9; }
+  .hero-in { padding: 26px 0 56px; }
   .hero-facts { grid-template-columns: repeat(3, 1fr); }
   .gallery { grid-template-columns: repeat(3, 1fr); gap: 10px; }
   .trust-grid { grid-template-columns: repeat(3, 1fr); }
@@ -391,7 +392,16 @@ button { font: inherit; }
   .reserve-grid { grid-template-columns: 1.15fr .85fr; gap: 26px; }
   .footer { padding-bottom: 48px; }
   .dock { display: none; }
-  .hero-in { padding: 92px 0 76px; }
+  .hero-media { position: absolute; inset: 0; width: auto; aspect-ratio: auto; }
+  .hero-media img { object-position: 100% 50%; }
+  .hero-media::after {
+    background:
+      linear-gradient(90deg, #0a0c10 0%, rgba(10, 12, 16, .96) 30%, rgba(10, 12, 16, .62) 46%, rgba(10, 12, 16, .10) 62%, rgba(10, 12, 16, .40) 100%),
+      linear-gradient(180deg, rgba(10, 12, 16, .10) 0%, rgba(10, 12, 16, .35) 100%);
+  }
+  .hero-in { padding: 88px 0 76px; }
+  .hero-in > * { max-width: 520px; }
+  .hero-in .hero-facts { grid-template-columns: 1fr; }
   .price-row { grid-template-columns: 1fr 180px; }
   .price-row:hover { background: #fcfdfe; }
 }
