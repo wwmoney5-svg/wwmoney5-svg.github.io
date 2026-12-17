@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>미리보기(임시)</title>
+<style>
+  html, body { margin: 0; background: #2a2f36; }
+  iframe { border: 0; background: #0a0c10; display: block; margin: 16px; }
+  iframe + iframe { margin-top: 24px; }
+</style>
+</head>
+<body>
+  <iframe id="m390" data-src="/" width="390" height="860" title="mobile 390"></iframe>
+  <iframe id="m768" data-src="/" width="768" height="900" title="tablet 768"></iframe>
+  <iframe id="d1366" data-src="/" width="1366" height="800" title="laptop 1366"></iframe>
+  <iframe id="d1920" data-src="/" width="1920" height="900" title="desktop 1920"></iframe>
+  <script>
+    var t = Date.now();
+    document.querySelectorAll('iframe').forEach(function (f) {
+      f.src = f.dataset.src + '?cb=' + t;
+    });
+  </script>
+</body>
+</html>

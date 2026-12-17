@@ -97,13 +97,16 @@ button { font: inherit; }
 
 /* ── 히어로 ───────────────────────────────────── */
 .hero { position: relative; color: #fff; overflow: hidden; background: #0a0c10; }
-.hero-media { position: relative; width: 100%; aspect-ratio: 2 / 1; overflow: hidden; }
-.hero-media img { display: block; width: 100%; height: 100%; object-fit: cover; object-position: 72% 48%; }
+/* 배경은 히어로 영역 전체를 덮고, 그 위에 글자가 얹힌다 */
+.hero-media { position: absolute; inset: 0; overflow: hidden; }
+.hero-media img { display: block; width: 100%; height: 100%; object-fit: cover; object-position: 74% 50%; }
 .hero-media::after {
   content: ""; position: absolute; inset: 0;
-  background: linear-gradient(180deg, rgba(10, 12, 16, .18) 0%, rgba(10, 12, 16, .34) 45%, rgba(10, 12, 16, .82) 86%, #0a0c10 100%);
+  background:
+    radial-gradient(115% 70% at 76% 58%, rgba(10, 12, 16, 0) 0%, rgba(10, 12, 16, .12) 52%, rgba(10, 12, 16, .60) 100%),
+    linear-gradient(180deg, rgba(10, 12, 16, .58) 0%, rgba(10, 12, 16, .60) 40%, rgba(10, 12, 16, .78) 100%);
 }
-.hero-in { position: relative; padding: 18px 20px 40px; }
+.hero-in { position: relative; padding: 36px 20px 46px; }
 .hero-kicker {
   display: inline-flex; align-items: center; gap: 8px;
   font-size: 13px; font-weight: 700; letter-spacing: .02em;
@@ -368,8 +371,7 @@ button { font: inherit; }
 
 /* ── 넓은 화면 ────────────────────────────────── */
 @media (min-width: 640px) {
-  .hero-media { aspect-ratio: 21 / 9; }
-  .hero-in { padding: 26px 20px 56px; }
+  .hero-in { padding: 52px 20px 60px; }
   .hero-facts { grid-template-columns: repeat(3, 1fr); }
   .gallery { grid-template-columns: repeat(3, 1fr); gap: 10px; }
   .trust-grid { grid-template-columns: repeat(3, 1fr); }
@@ -393,7 +395,6 @@ button { font: inherit; }
   .reserve-grid { grid-template-columns: 1.15fr .85fr; gap: 26px; }
   .footer { padding-bottom: 48px; }
   .dock { display: none; }
-  .hero-media { position: absolute; inset: 0; width: auto; aspect-ratio: auto; }
   .hero-media img { object-position: 100% 50%; }
   .hero-media::after {
     background:
