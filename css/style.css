@@ -103,7 +103,7 @@ button { font: inherit; }
   content: ""; position: absolute; inset: 0;
   background: linear-gradient(180deg, rgba(10, 12, 16, .18) 0%, rgba(10, 12, 16, .34) 45%, rgba(10, 12, 16, .82) 86%, #0a0c10 100%);
 }
-.hero-in { position: relative; padding: 18px 0 40px; }
+.hero-in { position: relative; padding: 18px 20px 40px; }
 .hero-kicker {
   display: inline-flex; align-items: center; gap: 8px;
   font-size: 13px; font-weight: 700; letter-spacing: .02em;
@@ -369,7 +369,7 @@ button { font: inherit; }
 /* ── 넓은 화면 ────────────────────────────────── */
 @media (min-width: 640px) {
   .hero-media { aspect-ratio: 21 / 9; }
-  .hero-in { padding: 26px 0 56px; }
+  .hero-in { padding: 26px 20px 56px; }
   .hero-facts { grid-template-columns: repeat(3, 1fr); }
   .gallery { grid-template-columns: repeat(3, 1fr); gap: 10px; }
   .trust-grid { grid-template-columns: repeat(3, 1fr); }
@@ -400,7 +400,7 @@ button { font: inherit; }
       linear-gradient(90deg, #0a0c10 0%, rgba(10, 12, 16, .96) 30%, rgba(10, 12, 16, .62) 46%, rgba(10, 12, 16, .10) 62%, rgba(10, 12, 16, .40) 100%),
       linear-gradient(180deg, rgba(10, 12, 16, .10) 0%, rgba(10, 12, 16, .35) 100%);
   }
-  .hero-in { padding: 88px 0 76px; }
+  .hero-in { padding: 88px 20px 76px; }
   .hero-in > * { max-width: 520px; }
   .hero-in .hero-facts { grid-template-columns: 1fr; }
   .price-row { grid-template-columns: 1fr 180px; }
