@@ -411,6 +411,16 @@ button { font: inherit; }
 .footer dd, .note, .faq .answer p, .promo p { overflow-wrap: anywhere; }
 .price-name, .price-row { min-width: 0; }
 
+/* 900~1199px: 차량이 커지는 구간이라 왼쪽을 더 어둡게 눌러 글씨 가독성 확보 */
+@media (min-width: 900px) and (max-width: 1199px) {
+  .hero-in > * { max-width: 500px; }
+  .hero-media::after {
+    background:
+      linear-gradient(90deg, #0a0c10 0%, rgba(10, 12, 16, .99) 34%, rgba(10, 12, 16, .86) 52%, rgba(10, 12, 16, .34) 72%, rgba(10, 12, 16, .20) 88%, rgba(10, 12, 16, .45) 100%),
+      linear-gradient(180deg, rgba(10, 12, 16, .10) 0%, rgba(10, 12, 16, .30) 100%);
+  }
+}
+
 /* 아주 좁은 화면(360px 미만) 헤더 한 줄 유지 */
 @media (max-width: 359px) {
   .brand { font-size: 15px; }
