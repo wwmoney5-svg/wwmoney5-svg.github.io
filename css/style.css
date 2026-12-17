@@ -25,6 +25,7 @@
 
 * { box-sizing: border-box; }
 
+
 html { scroll-behavior: smooth; scroll-padding-top: calc(var(--header-h) + 12px); }
 
 @media (prefers-reduced-motion: reduce) {
@@ -65,7 +66,7 @@ button { font: inherit; }
   border-bottom: 1px solid var(--line);
 }
 .header-in { display: flex; align-items: center; gap: 12px; height: var(--header-h); }
-.brand { display: flex; align-items: center; gap: 9px; font-weight: 800; letter-spacing: -.02em; font-size: 17px; }
+.brand { display: flex; align-items: center; gap: 9px; font-weight: 800; letter-spacing: -.02em; font-size: 17px; white-space: nowrap; flex: none; }
 .brand-dot {
   width: 26px; height: 26px; border-radius: 8px; flex: none;
   background: linear-gradient(135deg, var(--accent), #f59440);
@@ -96,8 +97,8 @@ button { font: inherit; }
 
 /* ── 히어로 ───────────────────────────────────── */
 .hero { position: relative; color: #fff; overflow: hidden; background: #0a0c10; }
-.hero-media { position: relative; width: 100%; aspect-ratio: 3 / 2; overflow: hidden; }
-.hero-media img { display: block; width: 100%; height: 100%; object-fit: cover; object-position: 76% 46%; }
+.hero-media { position: relative; width: 100%; aspect-ratio: 2 / 1; overflow: hidden; }
+.hero-media img { display: block; width: 100%; height: 100%; object-fit: cover; object-position: 72% 48%; }
 .hero-media::after {
   content: ""; position: absolute; inset: 0;
   background: linear-gradient(180deg, rgba(10, 12, 16, .18) 0%, rgba(10, 12, 16, .34) 45%, rgba(10, 12, 16, .82) 86%, #0a0c10 100%);
@@ -409,3 +410,10 @@ button { font: inherit; }
 /* 긴 주소·문자열이 좁은 화면에서 넘치지 않게 */
 .footer dd, .note, .faq .answer p, .promo p { overflow-wrap: anywhere; }
 .price-name, .price-row { min-width: 0; }
+
+/* 아주 좁은 화면(360px 미만) 헤더 한 줄 유지 */
+@media (max-width: 359px) {
+  .brand { font-size: 15px; }
+  .brand-dot { width: 22px; height: 22px; }
+  .btn-sm { padding: 8px 11px; font-size: 13px; }
+}
