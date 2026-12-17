@@ -12,8 +12,7 @@
     phoneText: "010-3210-3665",
     phoneTel: "tel:01032103665",      // 눌렀을 때 바로 전화
     phoneSms: "sms:01032103665",      // 문자 앱
-    talk: "https://talk.naver.com/w4u119", // 네이버 톡톡 채널
-    kakao: "",                        // 카카오톡 채널/오픈채팅 주소 (미개설 — 주소가 생기면 버튼이 나타납니다)
+    talk: "https://pf.kakao.com/_xkHGVK/chat", // 카카오톡 채널 1:1 상담 (버튼은 index.html에 직접 넣음)
     blog: "https://blog.naver.com/wwmoney5",
     formEndpoint: "",                 // Formspree 등 폼 서비스 주소를 넣으면 문자 대신 서버로 전송합니다
     formEmail: ""                     // 예: "wwmoney5@gmail.com" — 넣으면 '메일로 보내기' 버튼이 생깁니다
@@ -196,7 +195,7 @@
         "[강사장 블랙박스 예약 문의]",
         "이름: " + v("#f-name"),
         "연락처: " + v("#f-phone"),
-        "지역: " + v("#f-area"),
+        "출장 주소: " + v("#f-area"),
         "차종: " + v("#f-car")
       ];
       var when = v("#f-when");
@@ -211,7 +210,7 @@
       var need = ["#f-name", "#f-phone", "#f-area", "#f-car"];
       for (var i = 0; i < need.length; i++) {
         if (!$(need[i]).value.trim()) {
-          say("이름, 연락처, 지역, 차종을 적어 주세요.", "err");
+          say("이름, 연락처, 출장 주소, 차종을 적어 주세요.", "err");
           $(need[i]).focus();
           return;
         }
@@ -287,23 +286,10 @@
     });
   }
 
-  /* ── 카카오 링크가 생기면 버튼 추가 ──────────────────────────── */
-  function addKakao() {
-    if (!SITE.kakao) return;
-    $$(".contact-buttons").forEach(function (box) {
-      var a = el("a", "btn btn-ghost", "카카오톡 상담");
-      a.href = SITE.kakao;
-      a.target = "_blank";
-      a.rel = "noopener";
-      box.appendChild(a);
-    });
-  }
-
   function boot() {
     renderPrices();
     initGallery();
     initForm();
-    addKakao();
   }
 
   if (document.readyState === "loading") {
