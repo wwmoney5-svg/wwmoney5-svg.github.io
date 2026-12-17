@@ -103,8 +103,8 @@ button { font: inherit; }
 .hero-media::after {
   content: ""; position: absolute; inset: 0;
   background:
-    radial-gradient(115% 80% at 74% 56%, rgba(10, 12, 16, 0) 38%, rgba(10, 12, 16, .45) 100%),
-    linear-gradient(180deg, rgba(10, 12, 16, .50) 0%, rgba(10, 12, 16, .56) 38%, rgba(10, 12, 16, .74) 100%);
+    radial-gradient(120% 85% at 72% 52%, rgba(10, 12, 16, .18) 0%, rgba(10, 12, 16, .40) 45%, rgba(10, 12, 16, .70) 100%),
+    linear-gradient(180deg, rgba(10, 12, 16, .32) 0%, rgba(10, 12, 16, 0) 27%, rgba(10, 12, 16, 0) 58%, rgba(10, 12, 16, .44) 100%);
 }
 .hero-in { position: relative; padding: 36px 20px 46px; }
 .hero-kicker {
