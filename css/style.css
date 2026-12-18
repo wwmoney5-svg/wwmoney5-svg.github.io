@@ -428,3 +428,59 @@ button { font: inherit; }
   .brand-dot { width: 22px; height: 22px; }
   .btn-sm { padding: 8px 11px; font-size: 13px; }
 }
+
+/* ── 지역 랜딩 페이지 (2026-12-18 추가) ─────────── */
+.crumb { padding: 12px 0 12px; background: var(--bg); font-size: 13px; color: var(--muted); }
+.crumb ol { display: flex; flex-wrap: wrap; gap: 4px 6px; align-items: center; list-style: none; margin: 0; padding: 0; }
+.crumb li { display: inline-flex; align-items: center; }
+.crumb li + li::before { content: "›"; margin-right: 6px; color: var(--muted-2); }
+.crumb a { color: var(--ink-2); font-weight: 600; }
+.crumb a:hover { color: var(--accent); }
+.crumb [aria-current="page"] { color: var(--ink); font-weight: 700; }
+.nav a[aria-current="page"] { color: var(--accent); }
+
+.lead-text { margin: 0 0 10px; color: var(--ink-2); font-size: 15px; max-width: 46em; }
+.lead-text:last-child { margin-bottom: 0; }
+
+.local-links { display: grid; grid-template-columns: 1fr; gap: 10px; margin-top: 14px; }
+.local-link {
+  display: block; background: #fff; border: 1px solid var(--line); border-radius: var(--radius);
+  padding: 15px 16px; transition: border-color .12s ease, transform .12s ease;
+}
+.local-link:hover { border-color: var(--accent); transform: translateY(-1px); }
+.local-link[aria-current="page"] { border-color: var(--accent); background: var(--accent-soft); }
+.local-link .k { display: block; font-size: 12px; font-weight: 800; letter-spacing: .05em; color: var(--accent-dark); margin-bottom: 2px; }
+.local-link strong { display: block; font-size: 15.5px; letter-spacing: -.01em; }
+.local-link .d { display: block; font-size: 12.5px; color: var(--muted); margin-top: 3px; line-height: 1.5; }
+
+.case-grid { display: grid; grid-template-columns: 1fr; gap: 14px; }
+.case-card { background: #fff; border: 1px solid var(--line); border-radius: var(--radius); overflow: hidden; }
+.case-card img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; }
+.case-card .case-body { padding: 13px 15px 15px; }
+.case-card .case-place { display: block; font-size: 12px; font-weight: 800; letter-spacing: .03em; color: var(--accent-dark); margin-bottom: 2px; }
+.case-card strong { display: block; font-size: 15px; letter-spacing: -.01em; }
+.case-card p { margin: 5px 0 0; font-size: 13.5px; color: var(--muted); }
+
+.cta-band {
+  background: linear-gradient(115deg, #12212e, #1d3a4f 55%, #23506b);
+  color: #fff; border-radius: var(--radius-lg); padding: 26px 22px; box-shadow: var(--shadow);
+}
+.cta-band h2 { margin: 0 0 8px; font-size: clamp(20px, 4.8vw, 26px); letter-spacing: -.02em; }
+.cta-band p { margin: 0 0 18px; color: #cfdae3; font-size: 14.5px; }
+
+@media (min-width: 640px) {
+  .local-links { grid-template-columns: repeat(2, 1fr); }
+  .case-grid { grid-template-columns: repeat(2, 1fr); }
+  .cta-band { padding: 32px 34px; }
+}
+@media (min-width: 900px) {
+  .local-links { grid-template-columns: repeat(4, 1fr); }
+  .case-grid { grid-template-columns: repeat(3, 1fr); }
+  .crumb { padding: 14px 0 14px; font-size: 13.5px; }
+}
+@media (max-width: 420px) {
+  .header-cta .btn-sm { padding: 8px 10px; font-size: 13px; }
+  .header-in { gap: 8px; }
+}
+
+.local-title { margin: 30px 0 0; font-size: 18px; letter-spacing: -.02em; }
