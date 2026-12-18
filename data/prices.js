@@ -2,23 +2,16 @@
 window.PRICE_DATA = {
   "schema_version": 1,
   "updated_at": "2026-12-16",
-  "generated_at": "2026-12-16",
+  "generated_at": "2026-12-18",
   "status": "조정중",
-  "status_note": "가격 조정 예정. price_new 를 채우고 effective_date 를 넣으면 홈페이지·블로그 붙여넣기 자료에 한 번에 반영된다. 지금은 price (현재가) 만 유효.",
   "currency": "KRW",
   "rules": {
     "blackbox_basis": "국산차 기준 · 출장설치비 포함",
-    "battery_basis": "제품가 · 설치비 50,000원 별도",
-    "import_surcharge": 40000,
-    "suv_surcharge": 10000,
-    "import_note": "수입차는 기본 +40,000원, 전화 문의 병행",
-    "suv_note": "SUV·해치백·큰 차는 +10,000원",
-    "lcd_note": "에코파워팩 액정형은 별도 가격(price_lcd). 블로그 공지문에는 '액정형 LCD 2만원 추가'로 적혀 있으나 실제 표기 가격 차이는 6~7만원 — 사용자 확인 필요"
+    "battery_basis": "제품가 · 설치비 50,000원 별도"
   },
   "source": {
     "primary": "https://blog.naver.com/wwmoney5/224276919696",
-    "primary_label": "■■ 블랙박스 판매 리스트 ■■ (2026-05-06 공지)",
-    "secondary": "projects/kangsajang-price-comparison.md (2026-12-16 시세 비교)"
+    "primary_label": "■■ 블랙박스 판매 리스트 ■■ (2026-05-06 공지)"
   },
   "categories": [
     {
@@ -47,7 +40,6 @@ window.PRICE_DATA = {
       "was": 170000,
       "adjusted": false,
       "effective_date": null,
-      "note": "블로그 추천 품목",
       "show": true
     },
     {
@@ -64,7 +56,6 @@ window.PRICE_DATA = {
       "was": 180000,
       "adjusted": false,
       "effective_date": null,
-      "note": "블로그 추천 품목",
       "show": true
     },
     {
@@ -81,7 +72,6 @@ window.PRICE_DATA = {
       "was": 170000,
       "adjusted": false,
       "effective_date": null,
-      "note": "블로그 추천 품목",
       "show": true
     },
     {
@@ -98,7 +88,6 @@ window.PRICE_DATA = {
       "was": 300000,
       "adjusted": false,
       "effective_date": null,
-      "note": "급발진·실내 3채널",
       "show": true
     },
     {
@@ -115,7 +104,6 @@ window.PRICE_DATA = {
       "was": 240000,
       "adjusted": false,
       "effective_date": null,
-      "note": null,
       "show": true
     },
     {
@@ -132,7 +120,6 @@ window.PRICE_DATA = {
       "was": 260000,
       "adjusted": false,
       "effective_date": null,
-      "note": "블로그 추천 품목",
       "show": true
     },
     {
@@ -149,7 +136,6 @@ window.PRICE_DATA = {
       "was": 300000,
       "adjusted": false,
       "effective_date": null,
-      "note": "블로그 추천 품목. 원문에 '30만윈' 오타 있음 — 30만원으로 읽음",
       "show": true
     },
     {
@@ -166,7 +152,6 @@ window.PRICE_DATA = {
       "was": 440000,
       "adjusted": false,
       "effective_date": null,
-      "note": "룸미러형",
       "show": true
     },
     {
@@ -183,7 +168,6 @@ window.PRICE_DATA = {
       "was": 320000,
       "adjusted": false,
       "effective_date": null,
-      "note": "급발진 대비 3채널",
       "show": true
     },
     {
@@ -200,7 +184,6 @@ window.PRICE_DATA = {
       "was": null,
       "adjusted": false,
       "effective_date": null,
-      "note": "블로그 공지에 '단종' 표기. 판매하지 않음 — 홈페이지 표에서 제외",
       "show": false
     },
     {
@@ -217,7 +200,6 @@ window.PRICE_DATA = {
       "was": 210000,
       "adjusted": false,
       "effective_date": null,
-      "note": null,
       "show": true
     },
     {
@@ -234,7 +216,6 @@ window.PRICE_DATA = {
       "was": 240000,
       "adjusted": false,
       "effective_date": null,
-      "note": null,
       "show": true
     },
     {
@@ -251,7 +232,6 @@ window.PRICE_DATA = {
       "was": null,
       "adjusted": false,
       "effective_date": null,
-      "note": "블로그 공지에 '단종' 표기. 판매하지 않음 — 홈페이지 표에서 제외",
       "show": false
     },
     {
@@ -268,7 +248,6 @@ window.PRICE_DATA = {
       "was": 260000,
       "adjusted": false,
       "effective_date": null,
-      "note": "블로그 추천 품목",
       "show": true
     },
     {
@@ -285,7 +264,6 @@ window.PRICE_DATA = {
       "was": 320000,
       "adjusted": false,
       "effective_date": null,
-      "note": "블로그 추천 품목",
       "show": true
     },
     {
@@ -302,7 +280,6 @@ window.PRICE_DATA = {
       "was": 480000,
       "adjusted": false,
       "effective_date": null,
-      "note": "다나와에는 'QXD2'와 'QXD1 플러스'만 존재 — 정확한 모델명 확인 필요",
       "show": true
     },
     {
@@ -319,7 +296,6 @@ window.PRICE_DATA = {
       "was": 500000,
       "adjusted": false,
       "effective_date": null,
-      "note": null,
       "show": true
     },
     {
@@ -336,7 +312,6 @@ window.PRICE_DATA = {
       "was": 400000,
       "adjusted": false,
       "effective_date": null,
-      "note": "급발진·실내 3채널",
       "show": true
     },
     {
@@ -353,7 +328,6 @@ window.PRICE_DATA = {
       "was": 450000,
       "adjusted": false,
       "effective_date": null,
-      "note": "급발진·실외 4채널",
       "show": true
     },
     {
@@ -370,7 +344,6 @@ window.PRICE_DATA = {
       "was": null,
       "adjusted": false,
       "effective_date": null,
-      "note": "블로그 공지에 '설치시 전화문의'로만 표기 — 가격 미정, 표에 '전화 문의'로 노출",
       "show": true
     },
     {
@@ -387,7 +360,6 @@ window.PRICE_DATA = {
       "was": 230000,
       "adjusted": false,
       "effective_date": null,
-      "note": null,
       "show": true
     },
     {
@@ -404,7 +376,6 @@ window.PRICE_DATA = {
       "was": 420000,
       "adjusted": false,
       "effective_date": null,
-      "note": null,
       "show": true
     },
     {
@@ -421,7 +392,6 @@ window.PRICE_DATA = {
       "was": 180000,
       "adjusted": false,
       "effective_date": null,
-      "note": "보증 2년 무상 A/S",
       "show": true
     },
     {
@@ -438,7 +408,6 @@ window.PRICE_DATA = {
       "was": 220000,
       "adjusted": false,
       "effective_date": null,
-      "note": "블로그 추천 품목",
       "show": true
     },
     {
@@ -455,7 +424,6 @@ window.PRICE_DATA = {
       "was": 260000,
       "adjusted": false,
       "effective_date": null,
-      "note": "블로그 추천 품목",
       "show": true
     },
     {
@@ -472,7 +440,6 @@ window.PRICE_DATA = {
       "was": 300000,
       "adjusted": false,
       "effective_date": null,
-      "note": "보증 2년 무상 A/S",
       "show": true
     },
     {
@@ -489,7 +456,6 @@ window.PRICE_DATA = {
       "was": 140000,
       "adjusted": false,
       "effective_date": null,
-      "note": "액정형 21만원 (공지문의 '2만원 추가' 문구와 불일치)",
       "show": true
     },
     {
@@ -506,7 +472,6 @@ window.PRICE_DATA = {
       "was": 200000,
       "adjusted": false,
       "effective_date": null,
-      "note": "액정형 27만원",
       "show": true
     },
     {
@@ -523,7 +488,6 @@ window.PRICE_DATA = {
       "was": 280000,
       "adjusted": false,
       "effective_date": null,
-      "note": "액정형 34만원",
       "show": true
     },
     {
@@ -540,7 +504,6 @@ window.PRICE_DATA = {
       "was": 320000,
       "adjusted": false,
       "effective_date": null,
-      "note": "액정형 39만원",
       "show": true
     },
     {
@@ -557,7 +520,6 @@ window.PRICE_DATA = {
       "was": 360000,
       "adjusted": false,
       "effective_date": null,
-      "note": "액정형 43만원",
       "show": true
     },
     {
@@ -574,7 +536,6 @@ window.PRICE_DATA = {
       "was": 240000,
       "adjusted": false,
       "effective_date": null,
-      "note": "시세 비교에서 시장가와 차이가 가장 큰 품목 — 조정 후보",
       "show": true
     },
     {
@@ -591,7 +552,6 @@ window.PRICE_DATA = {
       "was": 210000,
       "adjusted": false,
       "effective_date": null,
-      "note": "현행 모델은 BAB-60 — 단종 여부 확인 필요",
       "show": true
     },
     {
@@ -608,7 +568,6 @@ window.PRICE_DATA = {
       "was": 320000,
       "adjusted": false,
       "effective_date": null,
-      "note": "현행 모델은 BAB-110 — 단종 여부 확인 필요",
       "show": true
     },
     {
@@ -625,7 +584,6 @@ window.PRICE_DATA = {
       "was": 350000,
       "adjusted": false,
       "effective_date": null,
-      "note": null,
       "show": true
     }
   ]

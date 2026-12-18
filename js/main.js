@@ -132,7 +132,8 @@
 
     // 기준 안내 (자세한 기준은 표 아래 고정 문구에 있음)
     var note = el("p", "note");
-    note.textContent = "품목 " + data.items.length + "개 · 마지막 갱신 " + (data.updated_at || "") +
+    var visibleCount = data.items.filter(function (i) { return i.show !== false; }).length;
+    note.textContent = "품목 " + visibleCount + "개 · 마지막 갱신 " + (data.updated_at || "") +
       (data.status ? " · 상태 " + data.status : "");
     host.appendChild(note);
   }
